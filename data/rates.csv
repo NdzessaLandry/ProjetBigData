@@ -1,0 +1,588 @@
+Pays,Serie,Date,Valeur,Unite,Source,Year,Month,Date_Collecte
+Afrique du Sud,Obligations 10 ans,2025-08-17 03:27:05.329197,10.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Afrique du Sud,Obligations 5 ans,2025-08-17 03:27:05.329197,9.8,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Afrique du Sud,SARB - Taux repo,2025-08-17 03:27:05.329197,8.25,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Australia,Taux d'intérêt réel,2015-12-31 00:00:00.000000,6.23777334791279,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Australia,Taux d'intérêt réel,2016-12-31 00:00:00.000000,6.12460674928936,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Australia,Taux d'intérêt réel,2017-12-31 00:00:00.000000,1.53619552626779,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Australia,Taux d'intérêt réel,2018-12-31 00:00:00.000000,3.32958805124833,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+Australia,Taux d'intérêt réel,2019-12-31 00:00:00.000000,1.57806683471944,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+Australia,Taux de dépôt,2015-12-31 00:00:00.000000,2.30416666666667,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Australia,Taux de dépôt,2016-12-31 00:00:00.000000,2.14166666666667,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Australia,Taux de dépôt,2017-12-31 00:00:00.000000,2.00833333333333,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Australia,Taux de dépôt,2018-12-31 00:00:00.000000,1.97916666666667,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+Australia,Taux de dépôt,2019-12-31 00:00:00.000000,1.55833333333333,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+Australia,Taux de prêt,2015-12-31 00:00:00.000000,5.575,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Australia,Taux de prêt,2016-12-31 00:00:00.000000,5.42083333333333,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Australia,Taux de prêt,2017-12-31 00:00:00.000000,5.2455,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Australia,Taux de prêt,2018-12-31 00:00:00.000000,5.26083333333333,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+Australia,Taux de prêt,2019-12-31 00:00:00.000000,5.101,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+Australie,Cash Rate,2025-08-17 03:27:05.329197,4.35,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Australie,Obligations 10 ans,2025-08-17 03:27:05.329197,4.2,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Australie,Obligations 5 ans,2025-08-17 03:27:05.329197,4.0,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Botswana,BoB - Bank Rate,2025-08-17 03:27:05.329197,5.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Botswana,Obligations 10 ans,2025-08-17 03:27:05.329197,8.2,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Canada,Obligations 10 ans,2025-08-17 03:27:05.329197,3.4,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Canada,Obligations 5 ans,2025-08-17 03:27:05.329197,3.2,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Canada,Taux d'intérêt réel,2015-12-31 00:00:00.000000,3.6745334582912,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Canada,Taux d'intérêt réel,2016-12-31 00:00:00.000000,1.96890522906262,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Canada,Taux d'intérêt réel,2017-12-31 00:00:00.000000,0.125752246427379,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Canada,Taux de dépôt,2015-12-31 00:00:00.000000,0.075,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Canada,Taux de dépôt,2016-12-31 00:00:00.000000,0.1,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Canada,Taux de dépôt,2017-12-31 00:00:00.000000,0.1,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Canada,Taux de prêt,2015-12-31 00:00:00.000000,2.775,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Canada,Taux de prêt,2016-12-31 00:00:00.000000,2.7,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Canada,Taux de prêt,2017-12-31 00:00:00.000000,2.7,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Canada,Taux directeur,2025-08-17 03:27:05.329197,4.75,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux d'intérêt réel,2015-12-31 00:00:00.000000,1.54106846018941,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux d'intérêt réel,2016-12-31 00:00:00.000000,6.92201135491608,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux d'intérêt réel,2017-12-31 00:00:00.000000,-8.75819408094445,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux d'intérêt réel,2018-12-31 00:00:00.000000,-2.35870301315836,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux d'intérêt réel,2019-12-31 00:00:00.000000,2.19909578279478,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux d'intérêt réel,2020-12-31 00:00:00.000000,4.88781543020781,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux d'intérêt réel,2021-12-31 00:00:00.000000,4.36620669870869,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux d'intérêt réel,2022-12-31 00:00:00.000000,0.142669652477037,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux d'intérêt réel,2023-12-31 00:00:00.000000,-5.64166239964291,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux d'intérêt réel,2024-12-31 00:00:00.000000,-7.03099094109369,%,Banque Mondiale,2024,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de dépôt,2015-12-31 00:00:00.000000,6.90833333333333,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de dépôt,2016-12-31 00:00:00.000000,7.85833333333333,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de dépôt,2017-12-31 00:00:00.000000,12.0916666666667,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de dépôt,2018-12-31 00:00:00.000000,12.3166666666667,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de dépôt,2019-12-31 00:00:00.000000,10.95,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de dépôt,2020-12-31 00:00:00.000000,7.78333333333333,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de dépôt,2021-12-31 00:00:00.000000,7.4,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de dépôt,2022-12-31 00:00:00.000000,8.425,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de dépôt,2023-12-31 00:00:00.000000,12.65,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de dépôt,2024-12-31 00:00:00.000000,19.1583333333333,%,Banque Mondiale,2024,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de prêt,2015-12-31 00:00:00.000000,11.625,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de prêt,2016-12-31 00:00:00.000000,13.6,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de prêt,2017-12-31 00:00:00.000000,18.175,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de prêt,2018-12-31 00:00:00.000000,18.3166666666667,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de prêt,2019-12-31 00:00:00.000000,16.1166666666667,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de prêt,2020-12-31 00:00:00.000000,11.3666666666667,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de prêt,2021-12-31 00:00:00.000000,9.425,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de prêt,2022-12-31 00:00:00.000000,10.5833333333333,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de prêt,2023-12-31 00:00:00.000000,17.7583333333333,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+"Egypt, Arab Rep.",Taux de prêt,2024-12-31 00:00:00.000000,24.2916666666667,%,Banque Mondiale,2024,12,2025-08-17 03:27:05
+Ghana,BoG - Policy Rate,2025-08-17 03:27:05.329197,29.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Ghana,Obligations 10 ans,2025-08-17 03:27:05.329197,28.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Ghana,Taux de dépôt,2015-12-31 00:00:00.000000,13.3391666666667,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Ghana,Taux de dépôt,2016-12-31 00:00:00.000000,13.0416666666667,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Ghana,Taux de dépôt,2017-12-31 00:00:00.000000,14.0625,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Ghana,Taux de dépôt,2018-12-31 00:00:00.000000,12.0833333333333,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+Ghana,Taux de dépôt,2019-12-31 00:00:00.000000,11.5,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+Ghana,Taux de dépôt,2020-12-31 00:00:00.000000,11.5,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+Ghana,Taux de dépôt,2021-12-31 00:00:00.000000,11.5,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+Ghana,Taux de dépôt,2022-12-31 00:00:00.000000,12.0520833333333,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+Ghana,Taux de dépôt,2023-12-31 00:00:00.000000,11.4166666666667,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+Ghana,Treasury Bills 91 jours,2025-08-17 03:27:05.329197,25.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Japan,Taux d'intérêt réel,2015-12-31 00:00:00.000000,-0.9484412297477,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Japan,Taux d'intérêt réel,2016-12-31 00:00:00.000000,0.622192760322802,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Japan,Taux d'intérêt réel,2017-12-31 00:00:00.000000,1.06914440735818,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Japan,Taux de dépôt,2015-12-31 00:00:00.000000,0.40625,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Japan,Taux de dépôt,2016-12-31 00:00:00.000000,0.300416666666667,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Japan,Taux de dépôt,2017-12-31 00:00:00.000000,0.320666666666667,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Japan,Taux de prêt,2015-12-31 00:00:00.000000,1.14283333333333,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Japan,Taux de prêt,2016-12-31 00:00:00.000000,1.04475,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Japan,Taux de prêt,2017-12-31 00:00:00.000000,0.994,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Japon,Obligations 10 ans,2025-08-17 03:27:05.329197,0.8,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Japon,TIBOR 3 mois,2025-08-17 03:27:05.329197,0.05,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Japon,Taux BoJ,2025-08-17 03:27:05.329197,0.25,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Kenya,CBK - Central Bank Rate,2025-08-17 03:27:05.329197,10.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Kenya,Obligations 10 ans,2025-08-17 03:27:05.329197,16.8,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Kenya,Taux d'intérêt réel,2015-12-31 00:00:00.000000,6.26880578270384,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Kenya,Taux d'intérêt réel,2016-12-31 00:00:00.000000,10.1181287134987,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Kenya,Taux d'intérêt réel,2017-12-31 00:00:00.000000,5.65674761585907,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Kenya,Taux d'intérêt réel,2018-12-31 00:00:00.000000,8.48796047494691,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+Kenya,Taux d'intérêt réel,2019-12-31 00:00:00.000000,7.83110074767397,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+Kenya,Taux d'intérêt réel,2020-12-31 00:00:00.000000,6.7146344090674,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+Kenya,Taux d'intérêt réel,2021-12-31 00:00:00.000000,7.42758100514372,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+Kenya,Taux d'intérêt réel,2022-12-31 00:00:00.000000,5.02892163035786,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+Kenya,Taux d'intérêt réel,2023-12-31 00:00:00.000000,7.0500938448989,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+Kenya,Taux de dépôt,2015-12-31 00:00:00.000000,9.18894521073093,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Kenya,Taux de dépôt,2016-12-31 00:00:00.000000,8.6886255727196,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Kenya,Taux de dépôt,2017-12-31 00:00:00.000000,7.67412325789829,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Kenya,Taux de dépôt,2018-12-31 00:00:00.000000,8.29270021657508,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+Kenya,Taux de dépôt,2019-12-31 00:00:00.000000,7.50607030577308,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+Kenya,Taux de dépôt,2020-12-31 00:00:00.000000,6.968703291374,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+Kenya,Taux de dépôt,2021-12-31 00:00:00.000000,6.68697378755183,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+Kenya,Taux de dépôt,2022-12-31 00:00:00.000000,7.1451755018279,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+Kenya,Taux de dépôt,2023-12-31 00:00:00.000000,9.16769017629068,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+Kenya,Taux de prêt,2015-12-31 00:00:00.000000,16.086613785739,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Kenya,Taux de prêt,2016-12-31 00:00:00.000000,16.5596306460545,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Kenya,Taux de prêt,2017-12-31 00:00:00.000000,13.6675725164372,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Kenya,Taux de prêt,2018-12-31 00:00:00.000000,13.0607588353757,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+Kenya,Taux de prêt,2019-12-31 00:00:00.000000,12.4411328875146,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+Kenya,Taux de prêt,2020-12-31 00:00:00.000000,11.9957846171539,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+Kenya,Taux de prêt,2021-12-31 00:00:00.000000,12.0799983467507,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+Kenya,Taux de prêt,2022-12-31 00:00:00.000000,12.3358409030593,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+Kenya,Taux de prêt,2023-12-31 00:00:00.000000,13.588501716128,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+Kenya,Treasury Bills 91 jours,2025-08-17 03:27:05.329197,15.2,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Maroc,BAM - Taux directeur,2025-08-17 03:27:05.329197,3.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Maroc,Obligations 10 ans,2025-08-17 03:27:05.329197,4.2,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Maroc,Treasury Bills 52 semaines,2025-08-17 03:27:05.329197,3.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Morocco,Taux de dépôt,2015-12-31 00:00:00.000000,3.80166666666667,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Morocco,Taux de dépôt,2016-12-31 00:00:00.000000,3.4625,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Morocco,Taux de dépôt,2017-12-31 00:00:00.000000,3.1225,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Morocco,Taux de dépôt,2018-12-31 00:00:00.000000,3.08916666666667,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+Morocco,Taux de dépôt,2019-12-31 00:00:00.000000,3.01166666666667,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+Morocco,Taux de dépôt,2020-12-31 00:00:00.000000,2.86583333333333,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+Morocco,Taux de dépôt,2021-12-31 00:00:00.000000,2.56833333333333,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+Morocco,Taux de dépôt,2022-12-31 00:00:00.000000,2.4775,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+Morocco,Taux de dépôt,2023-12-31 00:00:00.000000,2.78666666666667,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+Morocco,Taux de dépôt,2024-12-31 00:00:00.000000,2.84916666666667,%,Banque Mondiale,2024,12,2025-08-17 03:27:05
+Nigeria,CBN - MPR,2025-08-17 03:27:05.329197,18.75,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Nigeria,Obligations 10 ans,2025-08-17 03:27:05.329197,15.2,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Nigeria,Obligations 5 ans,2025-08-17 03:27:05.329197,14.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Nigeria,Taux d'intérêt réel,2015-12-31 00:00:00.000000,13.5961532451283,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Nigeria,Taux d'intérêt réel,2016-12-31 00:00:00.000000,6.68623362327265,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Nigeria,Taux d'intérêt réel,2017-12-31 00:00:00.000000,5.79056686533654,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Nigeria,Taux d'intérêt réel,2018-12-31 00:00:00.000000,6.05597715767932,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+Nigeria,Taux d'intérêt réel,2019-12-31 00:00:00.000000,4.52218849556078,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+Nigeria,Taux d'intérêt réel,2020-12-31 00:00:00.000000,5.37128021114731,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+Nigeria,Taux d'intérêt réel,2021-12-31 00:00:00.000000,1.22771853011479,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+Nigeria,Taux d'intérêt réel,2022-12-31 00:00:00.000000,0.91923189527194,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+Nigeria,Taux d'intérêt réel,2023-12-31 00:00:00.000000,1.23305048739489,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+Nigeria,Taux de dépôt,2015-12-31 00:00:00.000000,9.14833333333333,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Nigeria,Taux de dépôt,2016-12-31 00:00:00.000000,7.49520093404461,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Nigeria,Taux de dépôt,2017-12-31 00:00:00.000000,9.55448610385377,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Nigeria,Taux de dépôt,2018-12-31 00:00:00.000000,9.70071208222939,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+Nigeria,Taux de dépôt,2019-12-31 00:00:00.000000,8.90051680291667,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+Nigeria,Taux de dépôt,2020-12-31 00:00:00.000000,4.64662748565005,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+Nigeria,Taux de dépôt,2021-12-31 00:00:00.000000,4.20684802645598,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+Nigeria,Taux de dépôt,2022-12-31 00:00:00.000000,5.96335748938321,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+Nigeria,Taux de dépôt,2023-12-31 00:00:00.000000,7.83855968526663,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+Nigeria,Taux de prêt,2015-12-31 00:00:00.000000,16.8491666666667,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+Nigeria,Taux de prêt,2016-12-31 00:00:00.000000,16.8680157641191,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+Nigeria,Taux de prêt,2017-12-31 00:00:00.000000,17.5533333333333,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+Nigeria,Taux de prêt,2018-12-31 00:00:00.000000,16.9038969646886,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+Nigeria,Taux de prêt,2019-12-31 00:00:00.000000,15.3765869808333,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+Nigeria,Taux de prêt,2020-12-31 00:00:00.000000,13.6420216718796,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+Nigeria,Taux de prêt,2021-12-31 00:00:00.000000,11.4831327947137,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+Nigeria,Taux de prêt,2022-12-31 00:00:00.000000,12.3345442352326,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+Nigeria,Taux de prêt,2023-12-31 00:00:00.000000,14.010553734975,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+Nigeria,Treasury Bills 91 jours,2025-08-17 03:27:05.329197,12.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Norvège,Obligations 10 ans,2025-08-17 03:27:05.329197,3.0,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Norvège,Taux Norges Bank,2025-08-17 03:27:05.329197,4.5,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Nouvelle-Zélande,OCR,2025-08-17 03:27:05.329197,5.5,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Nouvelle-Zélande,Obligations 10 ans,2025-08-17 03:27:05.329197,4.7,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Ouganda,BoU - Central Bank Rate,2025-08-17 03:27:05.329197,10.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Ouganda,Obligations 10 ans,2025-08-17 03:27:05.329197,17.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Ouganda,Treasury Bills 91 jours,2025-08-17 03:27:05.329197,16.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2020-10-01 03:27:05.330224,0.1,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2021-01-01 03:27:05.330224,0.25,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2021-04-01 03:27:05.330224,0.25,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2021-07-01 03:27:05.330224,0.25,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2021-10-01 03:27:05.330224,0.25,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2022-01-01 03:27:05.330224,3.5,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2022-04-01 03:27:05.330224,3.5,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2022-07-01 03:27:05.330224,3.5,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2022-10-01 03:27:05.330224,3.5,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2023-01-01 03:27:05.330224,5.25,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2023-04-01 03:27:05.330224,5.25,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2023-07-01 03:27:05.330224,5.25,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2023-10-01 03:27:05.330224,5.25,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2024-01-01 03:27:05.330224,5.25,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2024-04-01 03:27:05.330224,5.25,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2024-07-01 03:27:05.330224,5.25,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2024-10-01 03:27:05.330224,5.25,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2025-01-01 03:27:05.330224,5.25,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2025-04-01 03:27:05.330224,5.25,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2025-07-01 03:27:05.330224,5.25,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Royaume-Uni,Bank Rate,2025-08-17 03:27:05.329197,5.25,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2020-10-01 03:27:05.330224,0.1,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2021-01-01 03:27:05.330224,0.25,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2021-04-01 03:27:05.330224,0.25,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2021-07-01 03:27:05.330224,0.25,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2021-10-01 03:27:05.330224,0.25,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2022-01-01 03:27:05.330224,3.5,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2022-04-01 03:27:05.330224,3.5,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2022-07-01 03:27:05.330224,3.5,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2022-10-01 03:27:05.330224,3.5,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2023-01-01 03:27:05.330224,5.25,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2023-04-01 03:27:05.330224,5.25,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2023-07-01 03:27:05.330224,5.25,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2023-10-01 03:27:05.330224,5.25,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2024-01-01 03:27:05.330224,5.25,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2024-04-01 03:27:05.330224,5.25,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2024-07-01 03:27:05.330224,5.25,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2024-10-01 03:27:05.330224,5.25,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2025-01-01 03:27:05.330224,5.25,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2025-04-01 03:27:05.330224,5.25,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2025-07-01 03:27:05.330224,5.25,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Royaume-Uni,LIBOR 3 mois,2025-08-17 03:27:05.329197,5.3,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2020-10-01 03:27:05.330224,0.6,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2021-01-01 03:27:05.330224,0.75,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2021-04-01 03:27:05.330224,0.75,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2021-07-01 03:27:05.330224,0.75,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2021-10-01 03:27:05.330224,0.75,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2022-01-01 03:27:05.330224,4.0,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2022-04-01 03:27:05.330224,4.0,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2022-07-01 03:27:05.330224,4.0,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2022-10-01 03:27:05.330224,4.0,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2023-01-01 03:27:05.330224,5.75,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2023-04-01 03:27:05.330224,5.75,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2023-07-01 03:27:05.330224,5.75,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2023-10-01 03:27:05.330224,5.75,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2024-01-01 03:27:05.330224,5.75,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2024-04-01 03:27:05.330224,5.75,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2024-07-01 03:27:05.330224,5.75,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2024-10-01 03:27:05.330224,5.75,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2025-01-01 03:27:05.330224,5.75,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2025-04-01 03:27:05.330224,5.75,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2025-07-01 03:27:05.330224,5.75,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Royaume-Uni,Obligations 10 ans,2025-08-17 03:27:05.329197,4.1,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+South Africa,Taux d'intérêt réel,2015-12-31 00:00:00.000000,3.66774283297157,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+South Africa,Taux d'intérêt réel,2016-12-31 00:00:00.000000,3.27825167845193,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+South Africa,Taux d'intérêt réel,2017-12-31 00:00:00.000000,4.64731548547952,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+South Africa,Taux d'intérêt réel,2018-12-31 00:00:00.000000,5.85618355804149,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+South Africa,Taux d'intérêt réel,2019-12-31 00:00:00.000000,5.26841565254553,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+South Africa,Taux d'intérêt réel,2020-12-31 00:00:00.000000,2.19841383909371,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+South Africa,Taux d'intérêt réel,2021-12-31 00:00:00.000000,0.472106500505819,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+South Africa,Taux d'intérêt réel,2022-12-31 00:00:00.000000,3.61854067499116,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+South Africa,Taux d'intérêt réel,2023-12-31 00:00:00.000000,6.38879358816707,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+South Africa,Taux d'intérêt réel,2024-12-31 00:00:00.000000,7.49369649661923,%,Banque Mondiale,2024,12,2025-08-17 03:27:05
+South Africa,Taux de dépôt,2015-12-31 00:00:00.000000,6.15333333333333,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+South Africa,Taux de dépôt,2016-12-31 00:00:00.000000,7.17166666666667,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+South Africa,Taux de dépôt,2017-12-31 00:00:00.000000,7.24583333333333,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+South Africa,Taux de dépôt,2018-12-31 00:00:00.000000,6.99833333333333,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+South Africa,Taux de dépôt,2019-12-31 00:00:00.000000,7.00833333333333,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+South Africa,Taux de dépôt,2020-12-31 00:00:00.000000,4.88083333333333,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+South Africa,Taux de dépôt,2021-12-31 00:00:00.000000,3.815,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+South Africa,Taux de dépôt,2022-12-31 00:00:00.000000,5.06666666666667,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+South Africa,Taux de dépôt,2023-12-31 00:00:00.000000,6.65166666666667,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+South Africa,Taux de dépôt,2024-12-31 00:00:00.000000,7.92,%,Banque Mondiale,2024,12,2025-08-17 03:27:05
+South Africa,Taux de prêt,2015-12-31 00:00:00.000000,9.41666666666667,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+South Africa,Taux de prêt,2016-12-31 00:00:00.000000,10.4583333333333,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+South Africa,Taux de prêt,2017-12-31 00:00:00.000000,10.375,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+South Africa,Taux de prêt,2018-12-31 00:00:00.000000,10.0833333333333,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+South Africa,Taux de prêt,2019-12-31 00:00:00.000000,10.125,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+South Africa,Taux de prêt,2020-12-31 00:00:00.000000,7.70833333333333,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+South Africa,Taux de prêt,2021-12-31 00:00:00.000000,7.04166666666667,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+South Africa,Taux de prêt,2022-12-31 00:00:00.000000,8.79166666666667,%,Banque Mondiale,2022,12,2025-08-17 03:27:05
+South Africa,Taux de prêt,2023-12-31 00:00:00.000000,11.5,%,Banque Mondiale,2023,12,2025-08-17 03:27:05
+South Africa,Taux de prêt,2024-12-31 00:00:00.000000,11.625,%,Banque Mondiale,2024,12,2025-08-17 03:27:05
+Suisse,Obligations 10 ans,2025-08-17 03:27:05.329197,0.9,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Suisse,SARON,2025-08-17 03:27:05.329197,1.7,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Suisse,Taux SNB,2025-08-17 03:27:05.329197,1.75,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Suède,Obligations 10 ans,2025-08-17 03:27:05.329197,2.3,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Suède,Taux Riksbank,2025-08-17 03:27:05.329197,4.0,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Tanzanie,BoT - Discount Rate,2025-08-17 03:27:05.329197,7.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Tanzanie,Obligations 10 ans,2025-08-17 03:27:05.329197,14.8,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Tanzanie,Treasury Bills 91 jours,2025-08-17 03:27:05.329197,11.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Tunisie,BCT - Taux directeur,2025-08-17 03:27:05.329197,8.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Tunisie,Obligations 10 ans,2025-08-17 03:27:05.329197,9.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+United States,Taux d'intérêt réel,2015-12-31 00:00:00.000000,2.31051464203483,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+United States,Taux d'intérêt réel,2016-12-31 00:00:00.000000,2.53723230004362,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+United States,Taux d'intérêt réel,2017-12-31 00:00:00.000000,2.26529637832404,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+United States,Taux d'intérêt réel,2018-12-31 00:00:00.000000,2.55474987327647,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+United States,Taux d'intérêt réel,2019-12-31 00:00:00.000000,3.57306216647089,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+United States,Taux d'intérêt réel,2020-12-31 00:00:00.000000,2.18628189883079,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+United States,Taux d'intérêt réel,2021-12-31 00:00:00.000000,-1.2585215893049,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+United States,Taux de prêt,2015-12-31 00:00:00.000000,3.26,%,Banque Mondiale,2015,12,2025-08-17 03:27:05
+United States,Taux de prêt,2016-12-31 00:00:00.000000,3.51166666666667,%,Banque Mondiale,2016,12,2025-08-17 03:27:05
+United States,Taux de prêt,2017-12-31 00:00:00.000000,4.09666666666667,%,Banque Mondiale,2017,12,2025-08-17 03:27:05
+United States,Taux de prêt,2018-12-31 00:00:00.000000,4.90416666666667,%,Banque Mondiale,2018,12,2025-08-17 03:27:05
+United States,Taux de prêt,2019-12-31 00:00:00.000000,5.2825,%,Banque Mondiale,2019,12,2025-08-17 03:27:05
+United States,Taux de prêt,2020-12-31 00:00:00.000000,3.54416666666667,%,Banque Mondiale,2020,12,2025-08-17 03:27:05
+United States,Taux de prêt,2021-12-31 00:00:00.000000,3.25,%,Banque Mondiale,2021,12,2025-08-17 03:27:05
+Zambie,BoZ - Policy Rate,2025-08-17 03:27:05.329197,13.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Zambie,Obligations 10 ans,2025-08-17 03:27:05.329197,25.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Zambie,Treasury Bills 91 jours,2025-08-17 03:27:05.329197,20.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2020-10-01 03:27:05.330224,3.25,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2021-01-01 03:27:05.330224,3.25,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2021-04-01 03:27:05.330224,3.25,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2021-07-01 03:27:05.330224,3.25,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2021-10-01 03:27:05.330224,3.25,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2022-01-01 03:27:05.330224,3.5,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2022-04-01 03:27:05.330224,3.5,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2022-07-01 03:27:05.330224,3.5,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2022-10-01 03:27:05.330224,3.5,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2023-01-01 03:27:05.330224,3.5,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2023-04-01 03:27:05.330224,3.5,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2023-07-01 03:27:05.330224,3.5,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2023-10-01 03:27:05.330224,3.5,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2024-01-01 03:27:05.330224,3.5,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2024-04-01 03:27:05.330224,3.5,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2024-07-01 03:27:05.330224,3.5,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2024-10-01 03:27:05.330224,3.5,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2025-01-01 03:27:05.330224,3.5,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2025-04-01 03:27:05.330224,3.5,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2025-07-01 03:27:05.330224,3.5,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Facilité marginale,2025-08-17 03:27:05.329197,6.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2020-10-01 03:27:05.330224,3.25,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2021-01-01 03:27:05.330224,3.25,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2021-04-01 03:27:05.330224,3.25,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2021-07-01 03:27:05.330224,3.25,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2021-10-01 03:27:05.330224,3.25,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2022-01-01 03:27:05.330224,3.5,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2022-04-01 03:27:05.330224,3.5,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2022-07-01 03:27:05.330224,3.5,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2022-10-01 03:27:05.330224,3.5,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2023-01-01 03:27:05.330224,3.5,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2023-04-01 03:27:05.330224,3.5,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2023-07-01 03:27:05.330224,3.5,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2023-10-01 03:27:05.330224,3.5,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2024-01-01 03:27:05.330224,3.5,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2024-04-01 03:27:05.330224,3.5,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2024-07-01 03:27:05.330224,3.5,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2024-10-01 03:27:05.330224,3.5,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2025-01-01 03:27:05.330224,3.5,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2025-04-01 03:27:05.330224,3.5,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2025-07-01 03:27:05.330224,3.5,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux d'escompte,2025-08-17 03:27:05.329197,5.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2020-10-01 03:27:05.330224,3.25,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2021-01-01 03:27:05.330224,3.25,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2021-04-01 03:27:05.330224,3.25,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2021-07-01 03:27:05.330224,3.25,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2021-10-01 03:27:05.330224,3.25,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2022-01-01 03:27:05.330224,3.5,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2022-04-01 03:27:05.330224,3.5,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2022-07-01 03:27:05.330224,3.5,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2022-10-01 03:27:05.330224,3.5,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2023-01-01 03:27:05.330224,3.5,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2023-04-01 03:27:05.330224,3.5,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2023-07-01 03:27:05.330224,3.5,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2023-10-01 03:27:05.330224,3.5,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2024-01-01 03:27:05.330224,3.5,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2024-04-01 03:27:05.330224,3.5,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2024-07-01 03:27:05.330224,3.5,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2024-10-01 03:27:05.330224,3.5,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2025-01-01 03:27:05.330224,3.5,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2025-04-01 03:27:05.330224,3.5,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2025-07-01 03:27:05.330224,3.5,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Zone CEMAC,BEAC - Taux directeur,2025-08-17 03:27:05.329197,3.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2020-10-01 03:27:05.330224,0.0,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2021-01-01 03:27:05.330224,0.0,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2021-04-01 03:27:05.330224,0.0,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2021-07-01 03:27:05.330224,0.0,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2021-10-01 03:27:05.330224,0.0,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2022-01-01 03:27:05.330224,1.25,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2022-04-01 03:27:05.330224,1.25,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2022-07-01 03:27:05.330224,1.25,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2022-10-01 03:27:05.330224,1.25,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2023-01-01 03:27:05.330224,4.0,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2023-04-01 03:27:05.330224,4.0,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2023-07-01 03:27:05.330224,4.0,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2023-10-01 03:27:05.330224,4.0,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2024-01-01 03:27:05.330224,4.5,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2024-04-01 03:27:05.330224,4.5,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2024-07-01 03:27:05.330224,4.5,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2024-10-01 03:27:05.330224,4.5,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2025-01-01 03:27:05.330224,4.5,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2025-04-01 03:27:05.330224,4.5,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2025-07-01 03:27:05.330224,4.5,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Zone Euro,EURIBOR 3 mois,2025-08-17 03:27:05.329197,3.9,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2020-10-01 03:27:05.330224,0.5,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2021-01-01 03:27:05.330224,0.5,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2021-04-01 03:27:05.330224,0.5,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2021-07-01 03:27:05.330224,0.5,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2021-10-01 03:27:05.330224,0.5,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2022-01-01 03:27:05.330224,1.75,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2022-04-01 03:27:05.330224,1.75,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2022-07-01 03:27:05.330224,1.75,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2022-10-01 03:27:05.330224,1.75,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2023-01-01 03:27:05.330224,4.5,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2023-04-01 03:27:05.330224,4.5,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2023-07-01 03:27:05.330224,4.5,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2023-10-01 03:27:05.330224,4.5,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2024-01-01 03:27:05.330224,5.0,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2024-04-01 03:27:05.330224,5.0,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2024-07-01 03:27:05.330224,5.0,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2024-10-01 03:27:05.330224,5.0,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2025-01-01 03:27:05.330224,5.0,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2025-04-01 03:27:05.330224,5.0,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2025-07-01 03:27:05.330224,5.0,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans Allemagne,2025-08-17 03:27:05.329197,2.6,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2020-10-01 03:27:05.330224,0.5,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2021-01-01 03:27:05.330224,0.5,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2021-04-01 03:27:05.330224,0.5,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2021-07-01 03:27:05.330224,0.5,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2021-10-01 03:27:05.330224,0.5,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2022-01-01 03:27:05.330224,1.75,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2022-04-01 03:27:05.330224,1.75,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2022-07-01 03:27:05.330224,1.75,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2022-10-01 03:27:05.330224,1.75,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2023-01-01 03:27:05.330224,4.5,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2023-04-01 03:27:05.330224,4.5,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2023-07-01 03:27:05.330224,4.5,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2023-10-01 03:27:05.330224,4.5,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2024-01-01 03:27:05.330224,5.0,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2024-04-01 03:27:05.330224,5.0,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2024-07-01 03:27:05.330224,5.0,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2024-10-01 03:27:05.330224,5.0,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2025-01-01 03:27:05.330224,5.0,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2025-04-01 03:27:05.330224,5.0,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2025-07-01 03:27:05.330224,5.0,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Zone Euro,Obligations 10 ans France,2025-08-17 03:27:05.329197,3.1,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2020-10-01 03:27:05.330224,0.0,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2021-01-01 03:27:05.330224,0.0,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2021-04-01 03:27:05.330224,0.0,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2021-07-01 03:27:05.330224,0.0,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2021-10-01 03:27:05.330224,0.0,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2022-01-01 03:27:05.330224,1.25,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2022-04-01 03:27:05.330224,1.25,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2022-07-01 03:27:05.330224,1.25,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2022-10-01 03:27:05.330224,1.25,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2023-01-01 03:27:05.330224,4.0,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2023-04-01 03:27:05.330224,4.0,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2023-07-01 03:27:05.330224,4.0,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2023-10-01 03:27:05.330224,4.0,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2024-01-01 03:27:05.330224,4.5,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2024-04-01 03:27:05.330224,4.5,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2024-07-01 03:27:05.330224,4.5,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2024-10-01 03:27:05.330224,4.5,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2025-01-01 03:27:05.330224,4.5,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2025-04-01 03:27:05.330224,4.5,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2025-07-01 03:27:05.330224,4.5,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Zone Euro,Taux BCE,2025-08-17 03:27:05.329197,4.5,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2020-10-01 03:27:05.330224,2.5,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2021-01-01 03:27:05.330224,2.5,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2021-04-01 03:27:05.330224,2.5,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2021-07-01 03:27:05.330224,2.5,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2021-10-01 03:27:05.330224,2.5,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2022-01-01 03:27:05.330224,2.5,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2022-04-01 03:27:05.330224,2.5,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2022-07-01 03:27:05.330224,2.5,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2022-10-01 03:27:05.330224,2.5,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2023-01-01 03:27:05.330224,2.5,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2023-04-01 03:27:05.330224,2.5,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2023-07-01 03:27:05.330224,2.5,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2023-10-01 03:27:05.330224,2.5,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2024-01-01 03:27:05.330224,2.5,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2024-04-01 03:27:05.330224,2.5,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2024-07-01 03:27:05.330224,2.5,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2024-10-01 03:27:05.330224,2.5,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2025-01-01 03:27:05.330224,2.5,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2025-04-01 03:27:05.330224,2.5,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2025-07-01 03:27:05.330224,2.5,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Facilité marginale,2025-08-17 03:27:05.329197,5.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2020-10-01 03:27:05.330224,2.5,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2021-01-01 03:27:05.330224,2.5,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2021-04-01 03:27:05.330224,2.5,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2021-07-01 03:27:05.330224,2.5,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2021-10-01 03:27:05.330224,2.5,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2022-01-01 03:27:05.330224,2.5,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2022-04-01 03:27:05.330224,2.5,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2022-07-01 03:27:05.330224,2.5,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2022-10-01 03:27:05.330224,2.5,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2023-01-01 03:27:05.330224,2.5,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2023-04-01 03:27:05.330224,2.5,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2023-07-01 03:27:05.330224,2.5,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2023-10-01 03:27:05.330224,2.5,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2024-01-01 03:27:05.330224,2.5,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2024-04-01 03:27:05.330224,2.5,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2024-07-01 03:27:05.330224,2.5,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2024-10-01 03:27:05.330224,2.5,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2025-01-01 03:27:05.330224,2.5,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2025-04-01 03:27:05.330224,2.5,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2025-07-01 03:27:05.330224,2.5,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux d'escompte,2025-08-17 03:27:05.329197,4.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2020-10-01 03:27:05.330224,2.5,%,Estimation historique,2020,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2021-01-01 03:27:05.330224,2.5,%,Estimation historique,2021,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2021-04-01 03:27:05.330224,2.5,%,Estimation historique,2021,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2021-07-01 03:27:05.330224,2.5,%,Estimation historique,2021,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2021-10-01 03:27:05.330224,2.5,%,Estimation historique,2021,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2022-01-01 03:27:05.330224,2.5,%,Estimation historique,2022,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2022-04-01 03:27:05.330224,2.5,%,Estimation historique,2022,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2022-07-01 03:27:05.330224,2.5,%,Estimation historique,2022,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2022-10-01 03:27:05.330224,2.5,%,Estimation historique,2022,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2023-01-01 03:27:05.330224,2.5,%,Estimation historique,2023,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2023-04-01 03:27:05.330224,2.5,%,Estimation historique,2023,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2023-07-01 03:27:05.330224,2.5,%,Estimation historique,2023,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2023-10-01 03:27:05.330224,2.5,%,Estimation historique,2023,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2024-01-01 03:27:05.330224,2.5,%,Estimation historique,2024,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2024-04-01 03:27:05.330224,2.5,%,Estimation historique,2024,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2024-07-01 03:27:05.330224,2.5,%,Estimation historique,2024,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2024-10-01 03:27:05.330224,2.5,%,Estimation historique,2024,10,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2025-01-01 03:27:05.330224,2.5,%,Estimation historique,2025,1,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2025-04-01 03:27:05.330224,2.5,%,Estimation historique,2025,4,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2025-07-01 03:27:05.330224,2.5,%,Estimation historique,2025,7,2025-08-17 03:27:05
+Zone UEMOA,BCEAO - Taux directeur,2025-08-17 03:27:05.329197,2.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Égypte,CBE - Taux directeur,2025-08-17 03:27:05.329197,19.25,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Égypte,Obligations 10 ans,2025-08-17 03:27:05.329197,20.5,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+Égypte,Treasury Bills 91 jours,2025-08-17 03:27:05.329197,18.0,%,Banques Centrales Africaines,2025,8,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2020-10-01 03:27:05.330224,0.25,%,Estimation historique,2020,10,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2021-01-01 03:27:05.330224,0.25,%,Estimation historique,2021,1,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2021-04-01 03:27:05.330224,0.25,%,Estimation historique,2021,4,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2021-07-01 03:27:05.330224,0.25,%,Estimation historique,2021,7,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2021-10-01 03:27:05.330224,0.25,%,Estimation historique,2021,10,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2022-01-01 03:27:05.330224,1.75,%,Estimation historique,2022,1,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2022-04-01 03:27:05.330224,1.75,%,Estimation historique,2022,4,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2022-07-01 03:27:05.330224,1.75,%,Estimation historique,2022,7,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2022-10-01 03:27:05.330224,1.75,%,Estimation historique,2022,10,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2023-01-01 03:27:05.330224,5.0,%,Estimation historique,2023,1,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2023-04-01 03:27:05.330224,5.0,%,Estimation historique,2023,4,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2023-07-01 03:27:05.330224,5.0,%,Estimation historique,2023,7,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2023-10-01 03:27:05.330224,5.0,%,Estimation historique,2023,10,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2024-01-01 03:27:05.330224,5.25,%,Estimation historique,2024,1,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2024-04-01 03:27:05.330224,5.25,%,Estimation historique,2024,4,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2024-07-01 03:27:05.330224,5.25,%,Estimation historique,2024,7,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2024-10-01 03:27:05.330224,5.25,%,Estimation historique,2024,10,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2025-01-01 03:27:05.330224,5.25,%,Estimation historique,2025,1,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2025-04-01 03:27:05.330224,5.25,%,Estimation historique,2025,4,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2025-07-01 03:27:05.330224,5.25,%,Estimation historique,2025,7,2025-08-17 03:27:05
+États-Unis,Bons du Trésor 3 mois,2025-08-17 03:27:05.329197,5.2,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2020-10-01 03:27:05.330224,0.25,%,Estimation historique,2020,10,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2021-01-01 03:27:05.330224,0.25,%,Estimation historique,2021,1,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2021-04-01 03:27:05.330224,0.25,%,Estimation historique,2021,4,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2021-07-01 03:27:05.330224,0.25,%,Estimation historique,2021,7,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2021-10-01 03:27:05.330224,0.25,%,Estimation historique,2021,10,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2022-01-01 03:27:05.330224,1.75,%,Estimation historique,2022,1,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2022-04-01 03:27:05.330224,1.75,%,Estimation historique,2022,4,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2022-07-01 03:27:05.330224,1.75,%,Estimation historique,2022,7,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2022-10-01 03:27:05.330224,1.75,%,Estimation historique,2022,10,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2023-01-01 03:27:05.330224,5.0,%,Estimation historique,2023,1,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2023-04-01 03:27:05.330224,5.0,%,Estimation historique,2023,4,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2023-07-01 03:27:05.330224,5.0,%,Estimation historique,2023,7,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2023-10-01 03:27:05.330224,5.0,%,Estimation historique,2023,10,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2024-01-01 03:27:05.330224,5.25,%,Estimation historique,2024,1,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2024-04-01 03:27:05.330224,5.25,%,Estimation historique,2024,4,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2024-07-01 03:27:05.330224,5.25,%,Estimation historique,2024,7,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2024-10-01 03:27:05.330224,5.25,%,Estimation historique,2024,10,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2025-01-01 03:27:05.330224,5.25,%,Estimation historique,2025,1,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2025-04-01 03:27:05.330224,5.25,%,Estimation historique,2025,4,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2025-07-01 03:27:05.330224,5.25,%,Estimation historique,2025,7,2025-08-17 03:27:05
+États-Unis,Fed Funds Rate,2025-08-17 03:27:05.329197,5.25,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2020-10-01 03:27:05.330224,0.75,%,Estimation historique,2020,10,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2021-01-01 03:27:05.330224,0.75,%,Estimation historique,2021,1,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2021-04-01 03:27:05.330224,0.75,%,Estimation historique,2021,4,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2021-07-01 03:27:05.330224,0.75,%,Estimation historique,2021,7,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2021-10-01 03:27:05.330224,0.75,%,Estimation historique,2021,10,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2022-01-01 03:27:05.330224,2.25,%,Estimation historique,2022,1,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2022-04-01 03:27:05.330224,2.25,%,Estimation historique,2022,4,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2022-07-01 03:27:05.330224,2.25,%,Estimation historique,2022,7,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2022-10-01 03:27:05.330224,2.25,%,Estimation historique,2022,10,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2023-01-01 03:27:05.330224,5.5,%,Estimation historique,2023,1,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2023-04-01 03:27:05.330224,5.5,%,Estimation historique,2023,4,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2023-07-01 03:27:05.330224,5.5,%,Estimation historique,2023,7,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2023-10-01 03:27:05.330224,5.5,%,Estimation historique,2023,10,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2024-01-01 03:27:05.330224,5.75,%,Estimation historique,2024,1,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2024-04-01 03:27:05.330224,5.75,%,Estimation historique,2024,4,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2024-07-01 03:27:05.330224,5.75,%,Estimation historique,2024,7,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2024-10-01 03:27:05.330224,5.75,%,Estimation historique,2024,10,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2025-01-01 03:27:05.330224,5.75,%,Estimation historique,2025,1,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2025-04-01 03:27:05.330224,5.75,%,Estimation historique,2025,4,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2025-07-01 03:27:05.330224,5.75,%,Estimation historique,2025,7,2025-08-17 03:27:05
+États-Unis,Obligations 10 ans,2025-08-17 03:27:05.329197,4.3,%,Taux publics actuels,2025,8,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2020-10-01 03:27:05.330224,0.45,%,Estimation historique,2020,10,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2021-01-01 03:27:05.330224,0.45,%,Estimation historique,2021,1,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2021-04-01 03:27:05.330224,0.45,%,Estimation historique,2021,4,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2021-07-01 03:27:05.330224,0.45,%,Estimation historique,2021,7,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2021-10-01 03:27:05.330224,0.45,%,Estimation historique,2021,10,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2022-01-01 03:27:05.330224,1.95,%,Estimation historique,2022,1,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2022-04-01 03:27:05.330224,1.95,%,Estimation historique,2022,4,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2022-07-01 03:27:05.330224,1.95,%,Estimation historique,2022,7,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2022-10-01 03:27:05.330224,1.95,%,Estimation historique,2022,10,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2023-01-01 03:27:05.330224,5.2,%,Estimation historique,2023,1,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2023-04-01 03:27:05.330224,5.2,%,Estimation historique,2023,4,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2023-07-01 03:27:05.330224,5.2,%,Estimation historique,2023,7,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2023-10-01 03:27:05.330224,5.2,%,Estimation historique,2023,10,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2024-01-01 03:27:05.330224,5.45,%,Estimation historique,2024,1,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2024-04-01 03:27:05.330224,5.45,%,Estimation historique,2024,4,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2024-07-01 03:27:05.330224,5.45,%,Estimation historique,2024,7,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2024-10-01 03:27:05.330224,5.45,%,Estimation historique,2024,10,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2025-01-01 03:27:05.330224,5.45,%,Estimation historique,2025,1,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2025-04-01 03:27:05.330224,5.45,%,Estimation historique,2025,4,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2025-07-01 03:27:05.330224,5.45,%,Estimation historique,2025,7,2025-08-17 03:27:05
+États-Unis,Obligations 2 ans,2025-08-17 03:27:05.329197,4.85,%,Taux publics actuels,2025,8,2025-08-17 03:27:05

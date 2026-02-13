@@ -1,0 +1,7 @@
+python -m venv C:\econ_dashboard\.venv
+C:\econ_dashboard\.venv\Scripts\activate
+pip install -r C:\econ_dashboard\requirements.txt
+streamlit run C:\econ_dashboard\app.py
+
+
+streamlit run C:\econ_dashboard\run_dashboard.py

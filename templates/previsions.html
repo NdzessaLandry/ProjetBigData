@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prévisions Économiques - Analyse</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/previsions.css') }}">
+  
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+      <div class="container">
+        <a class="navbar-brand" href="{{ url_for('index') }}">
+          <i class="fas fa-chart-line me-2"></i>
+          Recherche et analyse économique
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('index') }}">
+                <i class="fas fa-home me-1"></i>Accueil
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="{{ url_for('previsions') }}">
+                <i class="fas fa-search me-1"></i>Recherche avancée
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('resultats') }}">
+                <i class="fas fa-chart-bar me-1"></i>Analyses
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('economic_monitoring') }}" aria-label="veille">
+                  <i class="fas fa-envelope me-1"></i>Veille
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('contact') }}">
+                <i class="fas fa-envelope me-1"></i>Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+<main class="mt-4">
+  <!-- Messages Flash -->
+  <div class="container mt-5 pt-3">
+    <div id="alertContainer"></div>
+  </div>
+
+  <!-- Section de sélection du type d'analyse -->
+  <section class="analysis-options">
+    <div class="container mt-4">
+      <h2 class="text-center mb-4">Choisissez votre méthode d'analyse</h2>
+      <div class="row">
+        <div class="col-md-6 mb-6">
+          <div class="card h-100 analysis-option-card" id="card-document" onclick="showForm('document')">
+            <div class="card-body text-center">
+              <i class="fas fa-file-alt fa-3x mb-3 text-primary"></i>
+              <h5 class="card-title">Analyse de Documents</h5>
+              <p class="card-text">Analysez des fichiers PDF, DOCX ou texte pour extraire des informations clés.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 mb-6">
+          <div class="card h-100 analysis-option-card" id="card-site" onclick="showForm('site')">
+            <div class="card-body text-center">
+              <i class="fas fa-globe fa-3x mb-3 text-success"></i>
+              <h5 class="card-title">Analyse de Sites Web</h5>
+              <p class="card-text">Scrapez et analysez le contenu de sites web économiques spécifiques.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 mb-6">
+          
+            <a href="http://localhost:8501" target="_blank" style="text-decoration: none;">
+                <div class="card h-100 analysis-option-card" id="card-visualisation" onclick="showForm('visualisation')">
+                  <div class="card-body text-center">
+                    <i class="fas fa-chart-line fa-3x mb-3 text-info"></i>
+                    <h5 class="card-title">Visualisation Dynamique</h5>
+                    <p class="card-text">Générez des graphiques interactifs pour explorer l'évolution des indicateurs économiques sur différentes périodes.</p>
+                  </div>
+                </div>
+              </a>
+            
+        </div>
+        <div class="col-md-6 mb-6">
+          
+            <a href="http://localhost:8502" target="_blank" style="text-decoration: none;">
+                <div class="card h-100 analysis-option-card" id="card-visualisation" onclick="showForm('visualisation')">
+                  <div class="card-body text-center">
+                    <i class="fas fa-file-alt fa-3x mb-3 text-info" aria-hidden="true"></i>
+                    <h5 class="card-title mb-1">Résumé automatique</h5>
+                    <p class="card-text small text-muted mb-3">
+                      Générez un résumé clair et fidèle de vos documents (PDF, DOCX, TXT), avec longueur contrôlée et modes extractif/abstractive.
+                    </p>
+                  </div>
+                </div>
+            </a>
+            
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="analysis-form-section">
+    <div class="container">
+      <form id="analyse-form" method="POST" enctype="multipart/form-data" action="/analyser">
+        <input type="hidden" id="mode" name="mode" value="document" />
+
+        <!-- Formulaire pour documents -->
+        <div id="form-documents" class="form-group">
+          <label for="document">
+            <i class="fas fa-upload me-2"></i>Télécharger un document :
+          </label>
+          <input type="file" class="form-control" id="document" name="document" 
+                 accept=".pdf,.txt,.docx" />
+          <small class="form-text text-muted">
+            Formats acceptés : PDF, DOCX, TXT (Taille max : 16MB)
+          </small>
+          <div id="document-error" class="error-message"></div>
+        </div>
+        
+        
+        <div id="form-visual" class="form-group fade-in" style="display: none;">
+          
+        </div>
+
+        
+        <!--  sites web -->
+        <div id="form-sites" class="form-group" style="display: none;">
+          <div class="alert alert-info">
+            <i class="fas fa-info-circle me-2"></i>
+            <strong>Note :</strong> Vous pouvez sélectionner plusieurs sites prédéfinis, ou entrer une URL personnalisée, ou les deux.
+          </div>
+          
+          <!-- Section pour sélection multiple de sites -->
+          <div class="mb-4">
+            <label class="form-label">
+              <i class="fas fa-list me-2"></i>Choisir un ou plusieurs sites prédéfinis :
+            </label>
+            <div class="row">
+              <div class="col-md-6">
+                <div class="form-check">
+                  <input class="form-check-input site-checkbox" type="checkbox" id="site_leconomie" 
+                        value="https://leconomie.info" name="sites_selected">
+                  <label class="form-check-label" for="site_leconomie">
+                    L'Économie.info
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input site-checkbox" type="checkbox" id="site_cameroon_ceo" 
+                        value="https://cameroonceo.com" name="sites_selected">
+                  <label class="form-check-label" for="site_cameroon_ceo">
+                    Cameroon CEO
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input site-checkbox" type="checkbox" id="site_la_tribune" 
+                        value="https://afrique.latribune.fr/afrique-centrale/cameroun" name="sites_selected">
+                  <label class="form-check-label" for="site_la_tribune">
+                    Afrique La Tribune
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input site-checkbox" type="checkbox" id="site_actu_cameroun" 
+                        value="https://actucameroun.com" name="sites_selected">
+                  <label class="form-check-label" for="site_actu_cameroun">
+                    ActuCameroun
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input site-checkbox" type="checkbox" id="site_eco_business" 
+                        value="https://cameroon-eco-business.info" name="sites_selected">
+                  <label class="form-check-label" for="site_eco_business">
+                    Cameroon EcoBusiness
+                  </label>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-check">
+                  <input class="form-check-input site-checkbox" type="checkbox" id="site_minepat" 
+                        value="https://minepat.gov.cm/fr" name="sites_selected">
+                  <label class="form-check-label" for="site_minepat">
+                    MINEPAT
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input site-checkbox" type="checkbox" id="site_tresor" 
+                        value="https://www.tresor.economie.gouv.fr/Pays/CM" name="sites_selected">
+                  <label class="form-check-label" for="site_tresor">
+                    Trésor Économie France
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input site-checkbox" type="checkbox" id="site_rdpc" 
+                        value="https://journal.rdpcp.cm" name="sites_selected">
+                  <label class="form-check-label" for="site_rdpc">
+                    Journal RDPC
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input site-checkbox" type="checkbox" id="site_ecofin" 
+                        value="https://www.agenceecofin.com/actualites" name="sites_selected">
+                  <label class="form-check-label" for="site_ecofin">
+                    Agence Ecofin
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input site-checkbox" type="checkbox" id="site_jeune_afrique" 
+                        value="https://www.jeuneafrique.com" name="sites_selected">
+                  <label class="form-check-label" for="site_jeune_afrique">
+                    Jeune Afrique
+                  </label>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Boutons de sélection rapide -->
+            <div class="mt-3">
+              <button type="button" class="btn btn-sm btn-outline-primary me-2" onclick="selectAllSites()">
+                <i class="fas fa-check-double me-1"></i>Tout sélectionner
+              </button>
+              <button type="button" class="btn btn-sm btn-outline-secondary" onclick="clearAllSites()">
+                <i class="fas fa-times me-1"></i>Tout désélectionner
+              </button>
+            </div>
+            
+            <!-- Affichage du nombre de sites sélectionnés -->
+            <div class="mt-2">
+              <span id="selected-sites-count" class="badge bg-info">0 site(s) sélectionné(s)</span>
+            </div>
+          </div>
+          
+          <!-- URL personnalisée -->
+          <div class="mt-4">
+            <label for="site_url" class="form-label">
+              <i class="fas fa-link me-2"></i>Ou entrez une URL personnalisée :
+            </label>
+            <input type="url" name="site_url" id="site_url" 
+                  placeholder="https://www.exemple.com" class="form-control" />
+            <small class="form-text text-muted">
+              Cette URL sera analysée en plus des sites sélectionnés ci-dessus
+            </small>
+            <div id="url-error" class="error-message"></div>
+          </div>
+          
+          <!-- Champ caché pour stocker les sites sélectionnés -->
+          <input type="hidden" name="selected_sites" id="selected_sites" value="">
+          
+          <div class="mt-3">
+            <label for="annee">
+              <i class="fas fa-calendar me-2"></i>Filtrer par année (optionnel) :
+            </label>
+            <input type="number" name="annee" id="annee" 
+                   placeholder="2025" class="form-control" 
+                   min="2000" max="2030" />
+            <small class="form-text text-muted">
+              Laissez vide pour analyser toutes les années
+            </small>
+          </div>
+        </div>
+
+        <!--champ mot cle et bouton analyser - MASQUÉ EN MODE VISUALISATION -->
+        <div id="keyword-and-submit-group">
+          <div class="form-group" id="keyword-group">
+            <label for="keywords">
+              <i class="fas fa-search me-2"></i>Mots-clés à rechercher :
+            </label>
+            <input type="text" class="form-control" id="keywords" name="keywords" 
+                   placeholder="Exemple : inflation, croissance, PIB" required />
+            <small class="form-text text-muted">
+              Séparez les mots-clés par des virgules. Ex: inflation, croissance, économie
+            </small>
+            <div id="keywords-error" class="error-message"></div>
+          </div>
+        
+          <div class="text-center mt-4">
+            <button type="submit" class="btn btn-primary btn-lg" id="lancerAnalyseBtn">
+              <i class="fas fa-play me-2"></i>Lancer l'Analyse
+            </button>
+            <button type="button" class="btn btn-danger btn-lg ms-2" id="annulerAnalyseBtn" style="display: none;">
+              <i class="fas fa-stop me-2"></i>Annuler
+            </button>
+        
+            <div id="loadingIndicator" style="display: none; margin-top: 15px;">
+              <div class="loading-spinner"></div>
+              <span>Analyse en cours... Cette opération peut prendre quelques minutes.</span>
+            </div>
+          </div>
+        </div>
+
+      </form>
+    </div>
+  </section>
+</main>
+
+  <footer class="bg-dark text-white">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h5 class="footer-title">
+            <i class="fas fa-address-card me-2"></i>Contact
+          </h5>
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              <i class="fas fa-envelope me-2"></i>
+              <a href="mailto:abdelazizjunmbe@gmail.com" class="footer-link">
+                abdelazizjunmbe@gmail.com
+              </a>
+            </li>
+            <li class="mb-2">
+              <i class="fas fa-phone me-2"></i>
+              <a href="tel:+237698977560" class="footer-link">+237 698 977 560</a>
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt me-2"></i>
+              <span class="text-light">Immeuble Amakam, Rond Point Hilton</span>
+            </li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h5 class="footer-title">
+            <i class="fas fa-sitemap me-2"></i>Navigation
+          </h5>
+          <ul class="list-unstyled">
+            <li><a href="{{ url_for('index') }}" class="footer-link mb-2 d-block">Accueil</a></li>
+            <li><a href="{{ url_for('previsions') }}" class="footer-link mb-2 d-block">Recherche avancée</a></li>
+            <li><a href="{{ url_for('resultats') }}" class="footer-link mb-2 d-block">Analyses</a></li>
+            <li><a href="{{ url_for('contact') }}" class="footer-link mb-2 d-block">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h5 class="footer-title">
+            <i class="fas fa-info-circle me-2"></i>À propos
+          </h5>
+          <p class="text-light">
+            Système intégré de surveillance, de prévision et de contrôle des risques 
+            économiques pour le développement durable du Cameroun.
+          </p>
+          <div class="mt-3">
+            <i class="fas fa-award me-2" style="color: var(--secondary-color);"></i>
+            <span class="text-light">Excellence en analyse économique</span>
+          </div>
+        </div>
+      </div>
+      <hr class="my-4" style="border-color: #444;">
+      <div class="text-center">
+        <p class="mb-0">
+          &copy; 2025 Prévisions Économiques du Cameroun | 
+          <i class="fas fa-heart" style="color: var(--secondary-color);"></i> 
+          Conçu avec passion
+        </p>
+      </div>
+    </div>
+  </footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Auto-masquer les alertes après 5 secondes
+    const alerts = document.querySelectorAll('.alert');
+    alerts.forEach(alert => {
+        setTimeout(() => {
+            const bsAlert = new bootstrap.Alert(alert);
+            bsAlert.close();
+        }, 5000);
+    });
+
+    // Gestion de la soumission du formulaire
+    const form = document.getElementById('analyse-form');
+    const loadingIndicator = document.getElementById('loadingIndicator');
+    const submitBtn = document.getElementById('lancerAnalyseBtn');
+    const cancelBtn = document.getElementById('annulerAnalyseBtn');
+
+    form.addEventListener('submit', function(e) {
+        const mode = document.getElementById('mode').value;
+        
+        if (mode === 'visualisation') {
+            e.preventDefault();
+            showAlert('La fonctionnalité de visualisation sera bientôt disponible.', 'info');
+            return;
+        }
+
+        if (!validateForm()) {
+            e.preventDefault();
+            return;
+        }
+
+        // Afficher l'indicateur de chargement
+        loadingIndicator.style.display = 'block';
+        submitBtn.style.display = 'none';
+        cancelBtn.style.display = 'inline-block';
+    });
+
+    // Bouton annuler
+    cancelBtn.addEventListener('click', function() {
+        if (confirm('Êtes-vous sûr de vouloir annuler l\'analyse en cours ?')) {
+            window.location.reload();
+        }
+    });
+});
+
+function showForm(type) {
+    // Réinitialiser les cartes
+    document.querySelectorAll('.analysis-option-card').forEach(card => {
+        card.classList.remove('selected');
+    });
+    
+    // Sélectionner la carte cliquée
+    document.getElementById(`card-${type}`).classList.add('selected');
+    
+    // Cacher tous les formulaires
+    document.getElementById('form-documents').style.display = 'none';
+    document.getElementById('form-sites').style.display = 'none';
+    document.getElementById('form-visual').style.display = 'none';
+    
+    // Définir le mode
+    document.getElementById('mode').value = type;
+    
+    // Gestion des mots-clés selon le mode
+    const keywordGroup = document.getElementById('keyword-and-submit-group');
+    
+    if (type === 'document') {
+        document.getElementById('form-documents').style.display = 'block';
+        keywordGroup.classList.add('show');
+    } else if (type === 'site') {
+        document.getElementById('form-sites').style.display = 'block';
+        keywordGroup.classList.add('show');
+    } else if (type === 'visualisation') {
+        document.getElementById('form-visual').style.display = 'block';
+        // MASQUER complètement les mots-clés en mode visualisation
+        keywordGroup.classList.remove('show');
+    }
+}
+
+function validateForm() {
+    const mode = document.getElementById('mode').value;
+    let isValid = true;
+    
+    // Nettoyer les messages d'erreur
+    document.querySelectorAll('.error-message').forEach(el => el.textContent = '');
+    
+    if (mode === 'document') {
+        const documentInput = document.getElementById('document');
+        if (!documentInput.files.length) {
+            showError('document-error', 'Veuillez sélectionner un document');
+            isValid = false;
+        } else {
+            const file = documentInput.files[0];
+            const allowedTypes = ['.pdf', '.docx', '.txt'];
+            const fileExt = '.' + file.name.split('.').pop().toLowerCase();
+            
+            if (!allowedTypes.includes(fileExt)) {
+                showError('document-error', 'Format de fichier non supporté');
+                isValid = false;
+            }
+            
+            if (file.size > 16 * 1024 * 1024) {
+                showError('document-error', 'Le fichier est trop volumineux (max 16MB)');
+                isValid = false;
+            }
+        }
+    } else if (mode === 'site') {
+        const siteSelect = document.getElementById('site_select').value;
+        const siteUrl = document.getElementById('site_url').value;
+        
+        if (!siteSelect && !siteUrl) {
+            showError('url-error', 'Veuillez sélectionner un site ou entrer une URL');
+            isValid = false;
+        }
+        
+        if (siteUrl && !isValidUrl(siteUrl)) {
+            showError('url-error', 'URL invalide');
+            isValid = false;
+        }
+    }
+    
+    // Vérifier les mots-clés SEULEMENT pour document et site
+    if (mode === 'document' || mode === 'site') {
+        const keywords = document.getElementById('keywords').value.trim();
+        if (!keywords) {
+            showError('keywords-error', 'Veuillez entrer au moins un mot-clé');
+            isValid = false;
+        }
+    }
+    
+    return isValid;
+}
+
+function showError(elementId, message) {
+    const errorElement = document.getElementById(elementId);
+    if (errorElement) {
+        errorElement.textContent = message;
+    }
+}
+
+function isValidUrl(string) {
+    try {
+        new URL(string);
+        return true;
+    } catch (_) {
+        return false;
+    }
+}
+
+function updateSelectedSitesCount() {
+    const checkboxes = document.querySelectorAll('.site-checkbox:checked');
+    const count = checkboxes.length;
+    document.getElementById('selected-sites-count').textContent = `${count} site(s) sélectionné(s)`;
+    
+    // Mettre à jour le champ caché avec les URLs sélectionnées
+    const selectedUrls = Array.from(checkboxes).map(cb => cb.value);
+    document.getElementById('selected_sites').value = selectedUrls.join(',');
+}
+
+function selectAllSites() {
+    document.querySelectorAll('.site-checkbox').forEach(checkbox => {
+        checkbox.checked = true;
+    });
+    updateSelectedSitesCount();
+}
+
+function clearAllSites() {
+    document.querySelectorAll('.site-checkbox').forEach(checkbox => {
+        checkbox.checked = false;
+    });
+    updateSelectedSitesCount();
+}
+
+// Écouter les changements sur les checkboxes
+document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.site-checkbox').forEach(checkbox => {
+        checkbox.addEventListener('change', updateSelectedSitesCount);
+    });
+    
+    // Initialiser le compteur
+    updateSelectedSitesCount();
+});
+
+// Mettre à jour la fonction de validation
+function validateForm() {
+    const mode = document.getElementById('mode').value;
+    let isValid = true;
+    
+    // Nettoyer les messages d'erreur
+    document.querySelectorAll('.error-message').forEach(el => el.textContent = '');
+    
+    if (mode === 'document') {
+        const documentInput = document.getElementById('document');
+        if (!documentInput.files.length) {
+            showError('document-error', 'Veuillez sélectionner un document');
+            isValid = false;
+        } else {
+            const file = documentInput.files[0];
+            const allowedTypes = ['.pdf', '.docx', '.txt'];
+            const fileExt = '.' + file.name.split('.').pop().toLowerCase();
+            
+            if (!allowedTypes.includes(fileExt)) {
+                showError('document-error', 'Format de fichier non supporté');
+                isValid = false;
+            }
+            
+            if (file.size > 16 * 1024 * 1024) {
+                showError('document-error', 'Le fichier est trop volumineux (max 16MB)');
+                isValid = false;
+            }
+        }
+    } else if (mode === 'site') {
+        const selectedSites = document.getElementById('selected_sites').value;
+        const siteUrl = document.getElementById('site_url').value;
+        
+        if (!selectedSites && !siteUrl) {
+            showError('url-error', 'Veuillez sélectionner au moins un site ou entrer une URL');
+            isValid = false;
+        }
+        
+        if (siteUrl && !isValidUrl(siteUrl)) {
+            showError('url-error', 'URL personnalisée invalide');
+            isValid = false;
+        }
+    }
+    
+    // Vérifier les mots-clés SEULEMENT pour document et site
+    if (mode === 'document' || mode === 'site') {
+        const keywords = document.getElementById('keywords').value.trim();
+        if (!keywords) {
+            showError('keywords-error', 'Veuillez entrer au moins un mot-clé');
+            isValid = false;
+        }
+    }
+    
+    return isValid;
+}
+function showAlert(message, type = 'info') {
+    const alertContainer = document.getElementById('alertContainer');
+    const alertDiv = document.createElement('div');
+    alertDiv.className = `alert alert-${type} alert-dismissible fade show`;
+    alertDiv.innerHTML = `
+        <i class="fas fa-info-circle me-2"></i>
+        ${message}
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    `;
+    alertContainer.appendChild(alertDiv);
+    
+    // Auto-supprimer après 5 secondes
+    setTimeout(() => {
+        const bsAlert = new bootstrap.Alert(alertDiv);
+        bsAlert.close();
+    }, 5000);
+}
+
+// Initialisation par défaut
+showForm('document');
+</script>
+
+</body>
+</html>

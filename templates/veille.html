@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille Économique Cameroun</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+       
+        :root {
+        --primary-color: #2c5aa0;
+        --secondary-color: #ffd700;
+        --accent-color: #28a745;
+        --danger-color: #dc3545;
+        --dark-color: #1a1a1a;
+        --light-color: #f8f9fa;
+        --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        --shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.15);
+        --gradient: linear-gradient(135deg, var(--primary-color), #4a90e2);
+        --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        --border-radius: 15px;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .navbar {
+            background: rgba(26, 26, 26, 0.95) !important;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            position: fixed; 
+            top: 0;
+            width: 100%; 
+            z-index: 1000; 
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            min-height: 100vh;
+            padding-top: 80px; 
+        }
+
+        .navbar-brand {
+        color: var(--secondary-color) !important;
+        font-weight: 600;
+        transition: var(--transition);
+        }
+
+        .navbar-brand:hover {
+        color: #fff !important;
+        transform: translateY(-1px);
+        }
+
+        .nav-link {
+        color: #fff !important;
+        font-weight: 500;
+        transition: var(--transition);
+        position: relative;
+        }
+
+        .nav-link::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: -5px;
+        left: 50%;
+        background: var(--secondary-color);
+        transition: var(--transition);
+        transform: translateX(-50%);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+        width: 100%;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+        color: var(--secondary-color) !important;
+        }
+        body { background-color: #f8f9fa; font-family: 'Times New Roman', Times, serif; }
+        .navbar-brand { color: white !important; font-weight: bold; font-size: 1.5rem; }
+        .alert-card { transition: all 0.3s ease; border-left: 4px solid #dee2e6; margin-bottom: 1rem; }
+        .alert-card:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .alert-card.priority-high { border-left-color: var(--primary-red); background: linear-gradient(to right, #fff5f5, white); }
+        .alert-card.priority-medium { border-left-color: var(--primary-yellow); background: linear-gradient(to right, #fffbf0, white); }
+        .alert-card.priority-low { border-left-color: var(--primary-green); background: linear-gradient(to right, #f0fff4, white); }
+        .priority-badge { font-size: 0.8rem; font-weight: 600; }
+        .category-badge { font-size: 0.75rem; background: var(--cameroon-green); color: white; }
+        .stats-card { background: white; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); transition: transform 0.3s ease; }
+        .stats-card:hover { transform: translateY(-3px); }
+        .monitoring-btn { background: linear-gradient(45deg, var(--cameroon-green), var(--cameroon-red)); border: none; border-radius: 25px; padding: 10px 30px; color: white; font-weight: 600; transition: all 0.3s ease; }
+        .monitoring-btn:hover { transform: scale(1.05); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+        .source-indicator { width: 8px; height: 8px; border-radius: 50%; background: var(--cameroon-green); display: inline-block; margin-right: 5px; }
+        .keywords-container { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+        .keyword-tag { background: rgba(40, 167, 69, 0.1); color: var(--cameroon-green); padding: 2px 8px; border-radius: 12px; font-size: 0.8rem; border: 1px solid rgba(40, 167, 69, 0.2); }
+        .loading-spinner { display: none; text-align: center; padding: 20px; }
+        .chart-container, .filter-section { background: white; border-radius: 10px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+        @media (max-width: 768px) { .col-md-4, .col-md-6, .col-md-8 { margin-bottom: 20px; } }
+    </style>
+</head>
+<body>
+  
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="{{ url_for('index') }}">
+                    <i class="fas fa-chart-line me-2"></i>
+                    Recherche et analyse économique
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('index') }}" aria-label="Accueil">
+                                <i class="fas fa-home me-1"></i>Accueil
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('previsions') }}" aria-label="Recherche avancée">
+                                <i class="fas fa-search me-1"></i>Recherche avancée
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('resultats') }}" aria-label="Analyses">
+                                <i class="fas fa-chart-bar me-1"></i>Analyses
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="{{ url_for('economic_monitoring') }}" aria-label="veille">
+                                <i class="fas fa-envelope me-1"></i>Veille
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('contact') }}" aria-label="Contact">
+                                <i class="fas fa-envelope me-1"></i>Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    
+    <div class="container mt-4">
+        
+        <div class="row mb-4">
+            <div class="col-md-8">
+                <h2><i class="fas fa-eye text-primary"></i> Veille Économique en Temps Réel</h2> <br>
+                <!--<p class="text-muted">Surveillance automatique des sources officielles camerounaises pour détecter les opportunités d'affaires et changements réglementaires</p>-->
+            </div>
+            <div class="col-md-4 text-end">
+                <button id="runMonitoring" class="btn monitoring-btn" style="border-color: #1a1a1a; background-color: #4a90e2;">
+                    <i class="fas fa-sync-alt"></i> Lancer Veille
+                </button>
+                <div class="loading-spinner" id="loadingSpinner">
+                    <div class="spinner-border text-primary" role="status"><span class="visually-hidden">Scanning...</span></div>
+                    <p class="mt-2">Analyse en cours...</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mb-4">
+            
+            <div class="col-md-3">
+                <div class="stats-card p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h5 class="mb-0">{{ summary.period_days or 7 }}</h5>
+                            <small class="text-muted">Jours Analysés</small>
+                        </div>
+                        <i class="fas fa-calendar fa-2x text-info"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="stats-card p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h5 class="mb-0">{{ alerts|length if alerts is defined else (summary.category_stats|length if summary and summary.category_stats else 0) }}</h5>
+                            <small class="text-muted">Alertes Actives</small>
+                        </div>
+                        <i class="fas fa-bell fa-2x text-warning"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="stats-card p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            {% set high_priority = (alerts|selectattr('priority','equalto','high')|list|length) if alerts is defined else 0 %}
+                            <h5 class="mb-0 text-danger">{{ high_priority or 0 }}</h5>
+                            <small class="text-muted">Haute Priorité</small>
+                        </div>
+                        <i class="fas fa-exclamation-triangle fa-2x text-danger"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3">
+                <div class="stats-card p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h5 class="mb-0">{{ summary.source_performance|length if summary and summary.source_performance else 4 }}</h5>
+                            <small class="text-muted">Sources Actives</small>
+                        </div>
+                        <i class="fas fa-globe fa-2x text-success"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="filter-section">
+            <div class="row">
+                <div class="col-md-3">
+                    <label for="categoryFilter" class="form-label">Catégorie</label>
+                    <select class="form-select" id="categoryFilter">
+                        <option value="">Toutes</option>
+                        <option value="fiscal">Fiscal</option>
+                        <option value="commerce">Commerce</option>
+                        <option value="investment">Investissement</option>
+                        <option value="secteurs">Secteurs</option>
+                        <option value="financement">Financement</option>
+                        <option value="reglementation">Réglementation</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label for="priorityFilter" class="form-label">Priorité</label>
+                    <select class="form-select" id="priorityFilter">
+                        <option value="">Toutes</option>
+                        <option value="high">Haute</option>
+                        <option value="medium">Moyenne</option>
+                        <option value="low">Faible</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label for="daysFilter" class="form-label">Période</label>
+                    <select class="form-select" id="daysFilter">
+                        <option value="1">24h</option>
+                        <option value="3">3 jours</option>
+                        <option value="7" selected>7 jours</option>
+                        <option value="30">30 jours</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">&nbsp;</label>
+                    <button class="btn btn-primary d-block w-100" id="applyFilters">
+                        <i class="fas fa-filter"></i> Filtrer
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-12">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h4><i class="fas fa-newspaper"></i> Alertes Économiques Récentes</h4>
+                    <!--<span class="badge bg-primary">{{ alerts|length if alerts is defined else 0 }} résultats</span>-->
+                </div>
+
+                <div id="alertsContainer">
+                    {% if alerts and alerts|length > 0 %}
+                        {% for alert in alerts %}
+                        <div class="alert-card priority-{{ alert.priority }} card p-3 mb-3" 
+                             data-category="{{ alert.category }}" 
+                             data-priority="{{ alert.priority }}">
+                            <div class="row">
+                                <div class="col-md-8">
+                                    <div class="d-flex align-items-start mb-2">
+                                        <span class="source-indicator"></span>
+                                        <div class="flex-grow-1">
+                                            <h6 class="mb-1">{{ alert.title }}</h6>
+                                            <p class="text-muted small mb-2">{{ alert.content[:200] }}...</p>
+                                            {% if alert.keywords_matched %}
+                                            <div class="keywords-container">
+                                                {% for keyword in alert.keywords_matched %}
+                                                <span class="keyword-tag">{{ keyword }}</span>
+                                                {% endfor %}
+                                            </div>
+                                            {% endif %}
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 text-end">
+                                    <div class="mb-2">
+                                        <span class="priority-badge badge 
+                                            {% if alert.priority == 'high' %}bg-danger
+                                            {% elif alert.priority == 'medium' %}bg-warning text-dark
+                                            {% else %}bg-success
+                                            {% endif %}">
+                                            {% if alert.priority == 'high' %}Haute
+                                            {% elif alert.priority == 'medium' %}Moyenne
+                                            {% else %}Faible
+                                            {% endif %}
+                                        </span>
+                                        <span class="category-badge badge ms-1">{{ alert.category|upper }}</span>
+                                    </div>
+                                    <div class="text-muted small"><i class="fas fa-globe me-1"></i>{{ alert.source }}</div>
+                                    <div class="text-muted small">
+                                        <i class="fas fa-clock me-1"></i>
+                                        {% if alert.date_published %}
+                                            {{ alert.date_published|format_datetime }}
+                                        {% else %}
+                                            {{ alert.date_detected|format_datetime }}
+                                        {% endif %}
+                                    </div>
+                                    {% if alert.url and alert.url != '#' %}
+                                    <a href="{{ alert.url }}" target="_blank" class="btn btn-sm btn-outline-primary mt-2">
+                                        <i class="fas fa-external-link-alt"></i> Lire
+                                    </a>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    {% else %}
+                        <div class="text-center py-5">
+                            <i class="fas fa-search fa-3x text-muted mb-3"></i>
+                            <h5 class="text-muted">Aucune alerte pour le moment</h5>
+                            <p class="text-muted">Lancez une veille pour détecter les dernières opportunités économiques</p>
+                            <button class="btn btn-primary" onclick="document.getElementById('runMonitoring').click()">
+                                <i class="fas fa-sync-alt"></i> Démarrer la Veille
+                            </button>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+        // Monitoring
+        const runBtn = document.getElementById('runMonitoring');
+        const spinner = document.getElementById('loadingSpinner');
+        if (runBtn && spinner) {
+            runBtn.addEventListener('click', async function () {
+            const button = this;
+            button.style.display = 'none'; spinner.style.display = 'block';
+            try {
+                const response = await fetch('/api/run-monitoring', { method: 'POST', headers: { 'Content-Type': 'application/json' }});
+                const data = await response.json();
+                if (data.success) {
+                showAlert(`Veille terminée ! ${data.results.new_alerts} nouvelles alertes détectées (${data.results.high_priority} haute priorité)`, 'success');
+                setTimeout(() => window.location.reload(), 2000);
+                } else {
+                showAlert('Erreur lors de la veille: ' + (data.error || 'Inconnue'), 'error');
+                }
+            } catch (error) {
+                showAlert('Erreur technique: ' + error.message, 'error');
+            } finally {
+                spinner.style.display = 'none'; button.style.display = 'inline-block';
+            }
+            });
+        }
+
+        // Filtres
+        const applyBtn = document.getElementById('applyFilters');
+        if (applyBtn) {
+            applyBtn.addEventListener('click', async function () {
+            const category = document.getElementById('categoryFilter')?.value || '';
+            const priority = document.getElementById('priorityFilter')?.value || '';
+            const days = document.getElementById('daysFilter')?.value || '';
+            const params = new URLSearchParams();
+            if (category) params.append('category', category);
+            if (priority) params.append('priority', priority);
+            if (days) params.append('days', days);
+            try {
+                const response = await fetch(`/api/economic-alerts?${params.toString()}`);
+                const data = await response.json();
+                if (data.success) { updateAlertsDisplay(data.alerts || []); }
+                else { showAlert('Erreur lors du filtrage', 'error'); }
+            } catch (error) { showAlert('Erreur technique: ' + error.message, 'error'); }
+            });
+        }
+
+        // MAJ des alertes (client)
+        function updateAlertsDisplay(alerts) {
+            const container = document.getElementById('alertsContainer');
+            if (!container) return;
+            if (!alerts || alerts.length === 0) {
+            container.innerHTML = `
+                <div class="text-center py-5">
+                <i class="fas fa-filter fa-3x text-muted mb-3"></i>
+                <h5 class="text-muted">Aucune alerte correspondante</h5>
+                <p class="text-muted">Essayez d'ajuster vos filtres</p>
+                </div>`;
+            return;
+            }
+            let html = '';
+            alerts.forEach(alert => {
+            const pr = (alert.priority || 'low').toLowerCase();
+            const priorityClass = pr === 'high' ? 'bg-danger' : (pr === 'medium' ? 'bg-warning text-dark' : 'bg-success');
+            const priorityText = pr === 'high' ? 'HAUTE' : (pr === 'medium' ? 'MOYENNE' : 'FAIBLE');
+            const kws = Array.isArray(alert.keywords_matched) ? alert.keywords_matched : [];
+            const keywordsHtml = kws.map(kw => `<span class="keyword-tag">${escapeHtml(kw)}</span>`).join('');
+            const when = alert.date_published || alert.date_detected || new Date().toISOString();
+
+            html += `
+            <div class="alert-card priority-${pr} card p-3 mb-3" data-category="${escapeHtml(alert.category || '')}" data-priority="${pr}">
+                <div class="row">
+                <div class="col-md-8">
+                    <div class="d-flex align-items-start mb-2">
+                    <span class="source-indicator"></span>
+                    <div class="flex-grow-1">
+                        <h6 class="mb-1">${escapeHtml(alert.title || '(Sans titre)')}</h6>
+                        <p class="text-muted small mb-2">${escapeHtml((alert.content || '').substring(0, 200))}...</p>
+                        ${keywordsHtml ? `<div class="keywords-container">${keywordsHtml}</div>` : ''}
+                    </div>
+                    </div>
+                </div>
+                <div class="col-md-4 text-end">
+                    <div class="mb-2">
+                    <span class="priority-badge badge ${priorityClass}">${priorityText}</span>
+                    <span class="category-badge badge ms-1">${escapeHtml((alert.category || '').toUpperCase())}</span>
+                    </div>
+                    <div class="text-muted small"><i class="fas fa-globe me-1"></i>${escapeHtml(alert.source || '—')}</div>
+                    <div class="text-muted small"><i class="fas fa-clock me-1"></i>${formatDate(when)}</div>
+                    ${alert.url && alert.url !== '#' ?
+                    `<a href="${encodeURI(alert.url)}" target="_blank" class="btn btn-sm btn-outline-primary mt-2"><i class="fas fa-external-link-alt"></i> Lire</a>` : ''}
+                </div>
+                </div>
+            </div>`;
+            });
+            container.innerHTML = html;
+        }
+
+        // Utilitaires
+        function formatDate(dateString) {
+            const date = new Date(dateString);
+            if (isNaN(date)) return dateString;
+            return date.toLocaleDateString('fr-FR', { day:'2-digit', month:'2-digit', year:'numeric', hour:'2-digit', minute:'2-digit' });
+        }
+        function escapeHtml(str){ return String(str).replace(/[&<>"']/g, s => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s])); }
+        function showAlert(message, type) {
+            const alertDiv = document.createElement('div');
+            alertDiv.className = `alert alert-${type === 'success' ? 'success' : 'danger'} alert-dismissible fade show position-fixed`;
+            alertDiv.style.cssText = 'top:20px; right:20px; z-index:9999; min-width:300px;';
+            alertDiv.innerHTML = `${escapeHtml(message)} <button type="button" class="btn-close" data-bs-dismiss="alert"></button>`;
+            document.body.appendChild(alertDiv);
+            setTimeout(() => alertDiv.remove(), 5000);
+        }
+
+        // Auto-refresh 5 min
+        setInterval(() => { if (applyBtn) applyBtn.click(); }, 300000);
+        });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,604 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="description" content="Résultats d'analyse économique - Système de surveillance et prévisions économiques du Cameroun">
+    <meta name="keywords" content="résultats analyse, données économiques, prévisions Cameroun">
+    
+    <title>Résultats d'Analyse - Prévisions Économiques du Cameroun</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/resultats.css') }}" />
+
+<style>
+/* Styles pour les boutons de résumé */
+.btn-resume-compact {
+    padding: 4px 8px;
+    font-size: 0.8rem;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+.btn-resume-compact:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.resume-dropdown .dropdown-menu {
+    min-width: 200px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: none;
+    border-radius: 8px;
+}
+
+.resume-dropdown .dropdown-item {
+    padding: 8px 16px;
+    transition: all 0.2s ease;
+}
+
+.resume-dropdown .dropdown-item:hover {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    border-radius: 4px;
+    margin: 2px;
+}
+
+/* Modal pour résumé rapide */
+.modal-lg-custom {
+    max-width: 900px;
+}
+
+#modal-resume-content {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+#modal-stats {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+}
+
+.keyword-highlight-modal {
+    background-color: #fff3cd;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-weight: 500;
+}
+
+/* Animation pour le spinner */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.spinner-border {
+    animation: spin 1s linear infinite;
+}
+</style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="{{ url_for('index') }}">
+                    <i class="fas fa-chart-line me-2"></i>
+                    Recherche et analyse économique
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('index') }}" aria-label="Accueil">
+                                <i class="fas fa-home me-1"></i>Accueil
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('previsions') }}" aria-label="Recherche avancée">
+                                <i class="fas fa-search me-1"></i>Recherche avancée
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="{{ url_for('resultats') }}" aria-label="Analyses">
+                                <i class="fas fa-chart-bar me-1"></i>Analyses
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('economic_monitoring') }}" aria-label="veille">
+                                <i class="fas fa-envelope me-1"></i>Veille
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('contact') }}" aria-label="Contact">
+                                <i class="fas fa-envelope me-1"></i>Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- En-tête de l'analyse -->
+        <section class="analysis-header">
+            <div class="container">
+                <h1 class="analysis-title">
+                    <i class="fas fa-chart-line me-3"></i>
+                    Résultats d'Analyse
+                </h1>
+                <p class="analysis-subtitle">
+                    Découvrez les insights extraits de votre analyse économique
+                </p>
+            </div>
+        </section>
+
+        <div class="container main-container">
+            <!-- Messages Flash -->
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <div class="alert alert-{{ 'danger' if category == 'error' else category }} alert-dismissible fade show" role="alert">
+                            <i class="fas fa-{{ 'exclamation-triangle' if category == 'error' else 'check-circle' if category == 'success' else 'info-circle' }} me-2"></i>
+                            {{ message }}
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+
+            {% if view_mode == 'single' and analysis %}
+                <!-- Vue détaillée d'une analyse unique -->
+                <div class="analysis-details">
+                    <h3 class="mb-4">
+                        <i class="fas fa-info-circle me-2"></i>
+                        Détails de l'analyse
+                    </h3>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="detail-item">
+                                <i class="fas fa-cog detail-icon"></i>
+                                <div>
+                                    <strong>Mode d'analyse :</strong>
+                                    <span class="ms-2">{{ analysis.mode|title }}</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-key detail-icon"></i>
+                                <div>
+                                    <strong>Mots-clés :</strong>
+                                    <span class="ms-2">
+                                        {% for keyword in analysis.keywords %}
+                                            <span class="badge bg-primary me-1">{{ keyword }}</span>
+                                        {% endfor %}
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="detail-item">
+                                <i class="fas fa-calendar detail-icon"></i>
+                                <div>
+                                    <strong>Date d'analyse :</strong>
+                                    <span class="ms-2">{{ analysis.created_at.strftime('%d/%m/%Y à %H:%M') }}</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-{{ 'globe' if analysis.mode == 'site' else 'file' }} detail-icon"></i>
+                                <div>
+                                    <strong>Source :</strong>
+                                    <span class="ms-2">{{ analysis.site_url or analysis.filename or 'N/A' }}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Statistiques pour l'analyse unique -->
+                <div class="stats-grid">
+                    <div class="stats-card">
+                        <i class="fas fa-search stats-icon"></i>
+                        <span class="stats-number">{{ analysis.results_count }}</span>
+                        <div class="stats-label">Résultats trouvés</div>
+                    </div>
+                    <div class="stats-card">
+                        <i class="fas fa-key stats-icon"></i>
+                        <span class="stats-number">{{ analysis.keywords_count }}</span>
+                        <div class="stats-label">Mots-clés</div>
+                    </div>
+                    <div class="stats-card">
+                        <i class="fas fa-{{ 'globe' if analysis.mode == 'site' else 'file' }} stats-icon"></i>
+                        <span class="stats-number">{{ analysis.mode|title }}</span>
+                        <div class="stats-label">Type d'analyse</div>
+                    </div>
+                </div>
+
+
+                <!-- Résultats groupés par mot-clé -->
+                {% if analysis.results %}
+                    {% set results_by_keyword = {} %}
+                    {% for result in analysis.results %}
+                        {% set keyword = result.keyword_matched %}
+                        {% if keyword not in results_by_keyword %}
+                            {% set _ = results_by_keyword.update({keyword: []}) %}
+                        {% endif %}
+                        {% set _ = results_by_keyword[keyword].append(result) %}
+                    {% endfor %}
+
+                    {% for keyword, results in results_by_keyword.items() %}
+                        <div class="keyword-section">
+                            <div class="keyword-header">
+                                <h4 class="keyword-title">
+                                    <i class="fas fa-tag me-2"></i>
+                                    "{{ keyword }}"
+                                </h4>
+                                <span class="keyword-badge">{{ results|length }} résultat{{ 's' if results|length > 1 else '' }}</span>
+                            </div>
+                            <div class="keyword-content">
+                                {% for result in results %}
+                                    <div class="result-item">
+                                        <div class="result-meta">
+                                            <div class="meta-item">
+                                                <i class="fas fa-{{ 'globe' if result.type == 'site' else 'file' }} meta-icon"></i>
+                                                <span>{{ result.source }}</span>
+                                            </div>
+                                            {% if result.date %}
+                                                <div class="meta-item">
+                                                    <i class="fas fa-calendar meta-icon"></i>
+                                                    <span>{{ moment(result.date).format('DD/MM/YYYY') if moment else result.date[:10] }}</span>
+                                                </div>
+                                            {% endif %}
+                                            <div class="meta-item">
+                                                <i class="fas fa-text-width meta-icon"></i>
+                                                <span>{{ result.word_count or 0 }} mots</span>
+                                            </div>
+                                        </div>
+                                        <div class="result-text">
+                                            {{ result.content|replace(keyword, '<mark>' + keyword + '</mark>')|safe }}
+                                        </div>
+                                    </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+                    {% endfor %}
+                {% else %}
+                    <div class="no-results">
+                        <i class="fas fa-search no-results-icon"></i>
+                        <h4>Aucun résultat trouvé</h4>
+                        <p>Cette analyse n'a produit aucun résultat pour les mots-clés recherchés.</p>
+                    </div>
+                {% endif %}
+
+                <div class="action-buttons">
+                    <a href="{{ url_for('resultats') }}" class="btn btn-outline-modern btn-modern">
+                        <i class="fas fa-arrow-left me-2"></i>
+                        Retour aux analyses
+                    </a>
+                    <a href="{{ url_for('previsions') }}" class="btn btn-primary-modern btn-modern">
+                        <i class="fas fa-plus me-2"></i>
+                        Nouvelle Analyse
+                    </a>
+                    <form method="post" action="{{ url_for('supprimer_analyse', analysis_id=analysis.id) }}" style="display: inline;">
+                        <button type="submit" class="btn btn-outline-danger btn-modern" 
+                                onclick="return confirm('Êtes-vous sûr de vouloir supprimer cette analyse ?')">
+                            <i class="fas fa-trash me-2"></i>
+                            Supprimer
+                        </button>
+                    </form>
+                </div>
+
+            {% else %}
+                <!-- Statistiques globales -->
+                {% if analyses %}
+                    <div class="stats-grid">
+                        <div class="stats-card">
+                            <i class="fas fa-chart-bar stats-icon"></i>
+                            <span class="stats-number">{{ pagination.total if pagination else analyses|length }}</span>
+                            <div class="stats-label">Total analyses</div>
+                        </div>
+                        <div class="stats-card">
+                            <i class="fas fa-file stats-icon"></i>
+                            <span class="stats-number">{{ analyses|selectattr('mode', 'equalto', 'document')|list|length }}</span>
+                            <div class="stats-label">Analyses document</div>
+                        </div>
+                        <div class="stats-card">
+                            <i class="fas fa-globe stats-icon"></i>
+                            <span class="stats-number">{{ analyses|selectattr('mode', 'equalto', 'site')|list|length }}</span>
+                            <div class="stats-label">Analyses site</div>
+                        </div>
+                        <div class="stats-card">
+                            <i class="fas fa-clock stats-icon"></i>
+                            <span class="stats-number">{{ pagination.returned if pagination else analyses|length }}</span>
+                            <div class="stats-label">Cette page</div>
+                        </div>
+                    </div>
+                {% endif %}
+
+                <!-- Liste des analyses -->
+                {% if analyses %}
+                    <div class="modern-card">
+                        <div class="card-header-modern">
+                            <i class="fas fa-list me-2"></i>
+                            Liste des analyses
+                            {% if pagination %}
+                                ({{ pagination.returned }} sur {{ pagination.total }})
+                            {% endif %}
+                        </div>
+                        <div class="card-body-modern">
+                            {% for analysis in analyses %}
+                                <div class="analysis-list-item">
+                                    <div class="row align-items-center">
+                                        <div class="col-lg-8">
+                                            <h5 class="mb-2">
+                                                <i class="fas fa-{{ 'globe' if analysis.mode == 'site' else 'file' }} me-2"></i>
+                                                Analyse {{ analysis.mode|title }}
+                                                <span class="badge bg-{{ 'info' if analysis.mode == 'site' else 'primary' }} ms-2">
+                                                    {{ analysis.mode|title }}
+                                                </span>
+                                            </h5>
+                                            
+                                            <div class="mb-2">
+                                                <strong>Mots-clés :</strong>
+                                                {% for keyword in analysis.mots_cles[:5] %}
+                                                    <span class="badge bg-secondary me-1">{{ keyword }}</span>
+                                                {% endfor %}
+                                                {% if analysis.mots_cles|length > 5 %}
+                                                    <span class="text-muted">... et {{ analysis.mots_cles|length - 5 }} autre(s)</span>
+                                                {% endif %}
+                                            </div>
+                                            
+                                            <div class="text-muted">
+                                                <i class="fas fa-calendar me-1"></i>
+                                                {{ analysis.created_at.strftime('%d/%m/%Y à %H:%M') }}
+                                                
+                                                {% if analysis.site_url %}
+                                                    <i class="fas fa-link ms-3 me-1"></i>
+                                                    <a href="{{ analysis.site_url }}" target="_blank" class="source-link">
+                                                        {{ analysis.site_url[:50] }}...
+                                                    </a>
+                                                {% elif analysis.filename %}
+                                                    <i class="fas fa-file ms-3 me-1"></i>
+                                                    {{ analysis.filename }}
+                                                {% endif %}
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="col-lg-4 text-lg-end">
+                                            <div class="mb-2">
+                                                {% if analysis.stats %}
+                                                    <span class="badge bg-success">
+                                                        {{ analysis.stats.total_results }} résultat{{ 's' if analysis.stats.total_results > 1 else '' }}
+                                                    </span>
+                                                    <span class="badge bg-warning text-dark">
+                                                        {{ analysis.stats.keywords_found }} mot{{ 's' if analysis.stats.keywords_found > 1 else '' }}-clé{{ 's' if analysis.stats.keywords_found > 1 else '' }}
+                                                    </span>
+                                                {% endif %}
+                                            </div>
+                                            
+                                            
+                                    </div>
+                                </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    {% if pagination and pagination.total_pages > 1 %}
+                        <nav aria-label="Pagination des analyses">
+                            <ul class="pagination">
+                                {% if pagination.page > 1 %}
+                                    <li class="page-item">
+                                        <a class="page-link" href="{{ url_for('resultats', page=pagination.page-1, **filters) }}">
+                                            <i class="fas fa-chevron-left"></i>
+                                        </a>
+                                    </li>
+                                {% endif %}
+                                
+                                {% for page_num in range(1, pagination.total_pages + 1) %}
+                                    {% if page_num == pagination.page %}
+                                        <li class="page-item active">
+                                            <span class="page-link">{{ page_num }}</span>
+                                        </li>
+                                    {% elif page_num == 1 or page_num == pagination.total_pages or (page_num >= pagination.page - 2 and page_num <= pagination.page + 2) %}
+                                        <li class="page-item">
+                                            <a class="page-link" href="{{ url_for('resultats', page=page_num, **filters) }}">
+                                                {{ page_num }}
+                                            </a>
+                                        </li>
+                                    {% elif page_num == pagination.page - 3 or page_num == pagination.page + 3 %}
+                                        <li class="page-item disabled">
+                                            <span class="page-link">...</span>
+                                        </li>
+                                    {% endif %}
+                                {% endfor %}
+                                
+                                {% if pagination.page < pagination.total_pages %}
+                                    <li class="page-item">
+                                        <a class="page-link" href="{{ url_for('resultats', page=pagination.page+1, **filters) }}">
+                                            <i class="fas fa-chevron-right"></i>
+                                        </a>
+                                    </li>
+                                {% endif %}
+                            </ul>
+                        </nav>
+                    {% endif %}
+
+                {% else %}
+                    <!-- Aucune analyse trouvée -->
+                    <div class="no-results">
+                        <i class="fas fa-search no-results-icon"></i>
+                        <h4>Aucune analyse trouvée</h4>
+                        <p>
+                            {% if mode or user_id or keyword or date_from or date_to %}
+                                Aucune analyse ne correspond à vos critères de filtrage.
+                            {% else %}
+                                Vous n'avez pas encore créé d'analyse.
+                            {% endif %}
+                        </p>
+                        <div class="mt-3">
+                            <a href="{{ url_for('previsions') }}" class="btn btn-primary-modern btn-modern">
+                                <i class="fas fa-plus me-2"></i>
+                                Créer votre première analyse
+                            </a>
+                        </div>
+                    </div>
+                {% endif %}
+
+                <!-- Boutons d'action pour la vue liste -->
+                {% if analyses %}
+                    <div class="action-buttons">
+                        <a href="{{ url_for('index') }}" class="btn btn-primary-modern btn-modern">
+                            <i class="fas fa-plus me-2"></i>
+                            Nouvelle Analyse
+                        </a>
+                        <a href="{{ url_for('statistiques') }}" class="btn btn-outline-modern btn-modern">
+                            <i class="fas fa-chart-pie me-2"></i>
+                            Voir les Statistiques
+                        </a>
+                    </div>
+                {% endif %}
+
+            {% endif %}
+        </div>
+    </main>
+
+    <!-- Modal pour résumé rapide -->
+    <div class="modal fade" id="resumeModal" tabindex="-1" aria-labelledby="resumeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-lg-custom">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="resumeModalLabel">
+                        <i class="fas fa-summarize me-2"></i>Résumé intelligent
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- Loading -->
+                    <div id="modal-loading" class="text-center py-4">
+                        <div class="spinner-border text-primary" role="status">
+                            <span class="visually-hidden">Génération en cours...</span>
+                        </div>
+                        <p class="mt-2 text-muted">Génération du résumé en cours...</p>
+                    </div>
+                    
+                    <!-- Contenu du résumé -->
+                    <div id="modal-resume-content" style="display: none;">
+                        <div id="resume-text" class="mb-3" style="line-height: 1.7; font-size: 1.05rem;"></div>
+                        
+                        <!-- Statistiques -->
+                        <div id="modal-stats" class="row text-center p-3 rounded">
+                            <div class="col-4">
+                                <div class="h6 text-primary mb-0" id="modal-stat-original">-</div>
+                                <small class="text-muted">Mots original</small>
+                            </div>
+                            <div class="col-4">
+                                <div class="h6 text-success mb-0" id="modal-stat-resume">-</div>
+                                <small class="text-muted">Mots résumé</small>
+                            </div>
+                            <div class="col-4">
+                                <div class="h6 text-info mb-0" id="modal-stat-compression">-</div>
+                                <small class="text-muted">Compression</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Erreur -->
+                    <div id="modal-error" style="display: none;" class="alert alert-danger">
+                        <i class="fas fa-exclamation-triangle me-2"></i>
+                        <span id="error-message"></span>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-primary" onclick="copierResumeModal()">
+                        <i class="fas fa-copy me-1"></i>Copier
+                    </button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                    <a id="voir-resume-complet" href="#" class="btn btn-primary" style="display: none;">
+                        <i class="fas fa-external-link-alt me-1"></i>Page complète
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">
+                        <i class="fas fa-address-card me-2"></i>Contact
+                    </h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="mailto:abdelazizjunmbe@gmail.com" class="footer-link">
+                                abdelazizjunmbe@gmail.com
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-phone me-2"></i>
+                            <a href="tel:+237698977560" class="footer-link">+237 698 977 560</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            <span class="text-light">Immeuble Amakam, Rond Point Hilton</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">
+                        <i class="fas fa-sitemap me-2"></i>Navigation
+                    </h5>
+                    <ul class="list-unstyled">
+                        <li><a href="{{ url_for('index') }}" class="footer-link mb-2 d-block">Accueil</a></li>
+                        <li><a href="{{ url_for('previsions') }}" class="footer-link mb-2 d-block">Recherche avancée</a></li>
+                        <li><a href="{{ url_for('resultats') }}" class="footer-link mb-2 d-block">Analyses</a></li>
+                        <li><a href="{{ url_for('contact') }}" class="footer-link mb-2 d-block">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">
+                        <i class="fas fa-info-circle me-2"></i>À propos
+                    </h5>
+                    <p class="text-light">
+                        Système intégré de surveillance, de prévision et de contrôle des risques 
+                        économiques pour le développement durable du Cameroun.
+                    </p>
+                    <div class="mt-3">
+                        <i class="fas fa-award me-2" style="color: var(--secondary-color);"></i>
+                        <span class="text-light">Excellence en analyse économique</span>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: #444;">
+            <div class="text-center">
+                <p class="mb-0">
+                    &copy; 2025 Prévisions Économiques du Cameroun | 
+                    <i class="fas fa-heart" style="color: var(--secondary-color);"></i> 
+                    Conçu avec passion
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script>
+  
+</script>
+
+</body>
+</html>
